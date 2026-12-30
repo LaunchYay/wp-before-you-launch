@@ -1,17 +1,17 @@
-# Launch Readiness for WordPress
+# LaunchYay Before You Launch for WordPress
 
-Looks at your site before you launch it and names what is easy to forget: a site that still hides from search engines, "Hello world!", "lorem ipsum", links to a staging address, a menu item that leads to a draft. It only reads and changes nothing.
+A walk around a WordPress site before you launch it. Finds "lorem ipsum", "Hello world!", links to a staging address, a menu item that leads to a draft, dead links, a site that still hides from search engines. It only reads and changes nothing.
 
 ![The page under Tools](wordpress-org/screenshot-1.png)
 
-- **In the dashboard:** Tools, Launch Readiness.
-- **On the command line:** `wp launch-readiness check --outside --format=json`. It ends with 1 when there is something to mend.
+- **In the dashboard:** Tools, Before You Launch.
+- **On the command line:** `wp launchyay-prelaunch check --outside --format=json`. It ends with 1 when there is something to mend.
 
-Nothing is stored and nothing is sent to anyone. The look from outside opens your own address only. The whole list of checks stands in [readme.txt](launch-readiness/readme.txt).
+Nothing is stored and nothing is sent to anyone. The look from outside opens your own address only. The whole list of checks stands in [readme.txt](launchyay-before-you-launch/readme.txt).
 
 ## Install
 
-Copy the folder `launch-readiness` to `wp-content/plugins` and activate it. It needs WordPress 6.2 and PHP 7.4 or later.
+Copy the folder `launchyay-before-you-launch` to `wp-content/plugins` and activate it. It needs WordPress 6.2 and PHP 7.4 or later.
 
 ## Try it
 
