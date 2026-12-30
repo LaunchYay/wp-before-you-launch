@@ -1,5 +1,5 @@
 <?php
-// wp eval-file tests/data.php : a small site with known mistakes. Then: wp launch-readiness check --outside
+// wp eval-file tests/data.php : a small site with known mistakes. Then: wp launchyay-prelaunch check --outside
 $post = static function ( $title, $text, $status = 'publish', $type = 'page' ) {
 	return wp_insert_post( array( 'post_title' => $title, 'post_content' => $text, 'post_status' => $status, 'post_type' => $type ), true );
 };
